@@ -1,3 +1,6 @@
+# Makefile constroi o projeto de teste do mapa, compilando os arquivos com flag -Wall. C
+# Compila também os módulos do draw_map, para desenhar o mapa no final do teste.
+
 CC = gcc
 
 CFLAGS = -Wall
