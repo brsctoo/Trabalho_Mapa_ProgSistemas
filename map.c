@@ -60,8 +60,8 @@ void map_set(Map *m, int r, int c, char c_novo) {
     /* Define o caractere na posição (r, c). Não faz nada se fora dos limites. */
 
     if (!m || r < 0 || r >= (*m).rows || c < 0 || c >= (*m).cols) {
-        return;
         printf("Erro");
+        return;
     }
 
     (*m).grid[r][c] = c_novo;
